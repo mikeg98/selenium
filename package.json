@@ -3,8 +3,8 @@
     "@babel/preset-react": "^7.12.13",
     "@bazel/buildifier": "^4.0.0",
     "@bazel/ibazel": "^0.14.0",
-    "@bazel/jasmine": "^3.4.2",
-    "@bazel/typescript": "^3.4.2",
+    "@bazel/jasmine": "^5.8.1",
+    "@bazel/typescript": "^5.8.1",
     "@testing-library/jest-dom": "^5.11.9",
     "@testing-library/react": "^11.2.5",
     "@testing-library/user-event": "^12.7.0",
@@ -22,7 +22,7 @@
     "identity-obj-proxy": "^3.0.0",
     "jasmine": "^3.6.3",
     "mocha": "^8.1.0",
-    "multer": "^1.4.2",
+    "multer": "^2.2.0",
     "prettier": "^2.2.1",
     "serve-index": "^1.9.1",
     "sinon": "^7.5.0",
@@ -47,10 +47,10 @@
     "react-dom": "^17.0.1",
     "react-modal": "^3.12.1",
     "react-router-dom": "^5.2.0",
-    "react-scripts": "^4.0.3",
+    "react-scripts": "^5.0.1",
     "rimraf": "^2.7.1",
     "source-map-explorer": "^2.5.2",
-    "tmp": "^0.2.1",
-    "ws": "^7.3.1"
+    "tmp": "^0.2.7",
+    "ws": "^7.5.13"
   }
 }
